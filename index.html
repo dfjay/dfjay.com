@@ -5,57 +5,75 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
             name="description"
-            content="dfjay - Backend developer focused on building reliable, scalable systems"
+            content="dfjay, backend developer. I mainly write Go, use NixOS and nix-darwin, and maintain packages in nixpkgs."
     />
     <title>dfjay | Backend Developer</title>
+    <link rel="canonical" href="https://dfjay.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dfjay.com/" />
+    <meta property="og:title" content="dfjay | Backend Developer" />
+    <meta
+            property="og:description"
+            content="Backend developer. I mainly write Go, use NixOS and nix-darwin, and maintain packages in nixpkgs."
+    />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 </head>
 <body>
-<div class="container">
+<main class="container">
     <!-- Intro -->
     <section class="intro">
         <div class="intro-header">
             <h1>dfjay</h1>
         </div>
         <div class="intro-content">
-            <p>Backend developer. I write services, automate things, and keep systems running.</p>
+            <p>I'm a backend developer. I mostly write Go, manage my machines with Nix, and maintain packages in nixpkgs.</p>
         </div>
     </section>
 
     <!-- Technologies -->
     <section class="section">
-        <h2>Technologies</h2>
+        <h2>Stack</h2>
         <div class="tech-grid">
             <div class="tech-item">
                 <h3>Go</h3>
-                <p>Main language for everything backend</p>
+                <p>Services and CLI tools. Most of what I write today.</p>
             </div>
             <div class="tech-item">
-                <h3>Kotlin</h3>
-                <p>Second pick for backend work</p>
+                <h3>Kotlin &amp; Java</h3>
+                <p>Backend services on the JVM.</p>
             </div>
             <div class="tech-item">
-                <h3>Java</h3>
-                <p>Know it, use it when needed</p>
+                <h3>Nix</h3>
+                <p>NixOS and nix-darwin on every machine I own.</p>
             </div>
             <div class="tech-item">
                 <h3>TypeScript</h3>
-                <p>For when I have to touch frontend</p>
+                <p>Frontend, when a project needs one.</p>
             </div>
         </div>
     </section>
 
     <!-- Selected Work -->
     <section class="section">
-        <h2>Selected Work</h2>
+        <h2>Projects</h2>
         <div class="project-grid">
-            <!--
-            <a class="project-item" href="#">
-                <h3>Project</h3>
-                <p>Description</p>
+            <a class="project-item" href="https://github.com/dfjay/princo">
+                <h3>princo</h3>
+                <p>A Go CLI for managing sing-box and Xray VPN servers from one YAML file, including server configs, client profiles and subscription links.</p>
             </a>
-            -->
+            <a class="project-item" href="https://github.com/dfjay/smudge">
+                <h3>smudge</h3>
+                <p>A Swift tool that adds multi-touch gestures to external USB touchscreens on macOS: tap, drag, two-finger scroll, right-click and pinch.</p>
+            </a>
+            <a class="project-item" href="https://github.com/NixOS/nixpkgs/pulls?q=is%3Apr+author%3Adfjay">
+                <h3>nixpkgs</h3>
+                <p>I maintain <span class="nowrap">jan</span>, <span class="nowrap">svelte-check</span>, <span class="nowrap">svelte-language-server</span>, <span class="nowrap">docker-credential-helpers</span>, <span class="nowrap">eclipse-mat</span> and <span class="nowrap">soundsource</span>. I also update packages, fix Darwin issues and add new packages.</p>
+            </a>
+            <a class="project-item" href="https://github.com/dfjay/dotfiles">
+                <h3>dotfiles</h3>
+                <p>One Nix flake for my laptop, desktop, three VPSes and an OpenWrt router. I use sops for secrets and Colmena for deployments.</p>
+            </a>
         </div>
     </section>
 
@@ -71,20 +89,20 @@
                 <span class="contact-name">GitHub</span>
                 <span class="contact-label">github.com/dfjay</span>
             </a>
-            <button class="contact-card gpg-button" id="gpg-open">
+            <button type="button" class="contact-card" id="gpg-open">
                 <span class="contact-name">GPG Key</span>
                 <span class="contact-label">Public key</span>
             </button>
         </div>
     </section>
-</div>
+</main>
 
 <!-- GPG Modal -->
-<div class="modal-overlay" id="gpg-modal" hidden>
+<dialog class="modal" id="gpg-modal" aria-labelledby="gpg-title">
     <div class="modal-content">
         <div class="modal-header">
-            <h3>GPG Public Key</h3>
-            <button class="modal-close" id="gpg-close">&times;</button>
+            <h3 id="gpg-title">GPG Public Key</h3>
+            <button type="button" class="modal-close" id="gpg-close" aria-label="Close">&times;</button>
         </div>
         <pre class="gpg-key" id="gpg-key-text">-----BEGIN PGP PUBLIC KEY BLOCK-----
 
@@ -164,9 +182,9 @@ a2CRhJaRHmQEQ6BvOIGPsXeat2qdmaaqv0UAduJK62RlmAMSl0Jqfmbmbo6ftsPd
 XOdo0OjYAXtSm5TLYc9px/InCC3hLUcacBG64lJdP3zP
 =dxCL
 -----END PGP PUBLIC KEY BLOCK-----</pre>
-        <button class="copy-button" id="gpg-copy">Copy to clipboard</button>
+        <button type="button" class="copy-button" id="gpg-copy">Copy to clipboard</button>
     </div>
-</div>
+</dialog>
 
 <script src="js/main.js"></script>
 </body>
