@@ -143,15 +143,10 @@ a {
    ============================================================================ */
 
 .tech-grid,
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: var(--space-md);
-}
-
+.project-grid,
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: var(--space-md);
 }
 
@@ -201,6 +196,25 @@ a {
   color: inherit;
 }
 
+.contact-card-wide {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.contact-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.fingerprint {
+  font-family: var(--font-mono);
+}
+
 .contact-name {
   font-weight: 600;
   color: var(--text-primary);
@@ -212,92 +226,6 @@ a {
 }
 
 /* ============================================================================
-   MODAL
-   ============================================================================ */
-
-.modal {
-  margin: auto;
-  padding: 0;
-  border: none;
-  background: none;
-  color: inherit;
-  width: calc(100% - 2 * var(--space-lg));
-  max-width: 600px;
-  max-height: 80vh;
-}
-
-.modal::backdrop {
-  background: rgba(0, 0, 0, 0.8);
-  animation: fadeIn 0.2s ease-out;
-}
-
-.modal-content {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  max-height: 80vh;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  animation: slideUp 0.3s ease-out;
-}
-
-.modal-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: var(--space-lg);
-  border-bottom: 1px solid var(--border);
-}
-
-.modal-header h3 {
-  margin: 0;
-}
-
-.modal-close {
-  background: none;
-  border: none;
-  color: var(--text-muted);
-  font-size: 1.5rem;
-  cursor: pointer;
-  padding: var(--space-xs);
-  line-height: 1;
-  transition: color 0.2s;
-}
-
-.modal-close:hover {
-  color: var(--text-primary);
-}
-
-.gpg-key {
-  padding: var(--space-lg);
-  margin: 0;
-  overflow-x: auto;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--text-secondary);
-  background: var(--bg);
-  flex: 1;
-  overflow-y: auto;
-}
-
-.copy-button {
-  margin: var(--space-lg);
-  padding: var(--space-md) var(--space-lg);
-  background: var(--accent);
-  color: white;
-  border: none;
-  border-radius: var(--radius-md);
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.2s;
-}
-
-.copy-button:hover {
-  background: var(--accent-hover);
-}
-
-/* ============================================================================
    ANIMATIONS
    ============================================================================ */
 
@@ -305,17 +233,6 @@ a {
   from {
     opacity: 0;
     transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes slideUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
   }
   to {
     opacity: 1;

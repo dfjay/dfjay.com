@@ -89,48 +89,15 @@
                 <span class="contact-name">GitHub</span>
                 <span class="contact-label">github.com/dfjay</span>
             </a>
-            <button type="button" class="contact-card" id="gpg-open">
-                <span class="contact-name">GPG Key</span>
-                <span class="contact-label">Public key</span>
-            </button>
+            <a class="contact-card contact-card-wide" href="pgp.asc">
+                <span class="contact-text">
+                    <span class="contact-name">PGP Key</span>
+                    <span class="contact-label fingerprint">4A8A D708 448F 193C 3DD6 1F74 E660 AE2C 72C0 D9E2</span>
+                </span>
+                <span class="contact-label">Download ↓</span>
+            </a>
         </div>
     </section>
 </main>
-
-<!-- GPG Modal -->
-<dialog class="modal" id="gpg-modal" aria-labelledby="gpg-title">
-    <div class="modal-content">
-        <div class="modal-header">
-            <h3 id="gpg-title">GPG Public Key</h3>
-            <button type="button" class="modal-close" id="gpg-close" aria-label="Close">&times;</button>
-        </div>
-        <pre class="gpg-key" id="gpg-key-text">-----BEGIN PGP PUBLIC KEY BLOCK-----
-
-mDMEawfvjxYJKwYBBAHaRw8BAQdAG6jBKfGT8X8eovYt4bG1DgvGIRcaUxdl2xI9
-sKdicAS0FmRmamF5IDxtYWlsQGRmamF5LmNvbT6IkwQTFgoAOwIbAQULCQgHAgYV
-CgkICwIEFgIDAQIeAQIXgBYhBEqK1whEjxk8PdYfdOZgrixywNniBQJrB/C9AhkB
-AAoJEOZgrixywNnic/4BAPbE75iFIjfLME0Uzn+UKORufpkOnIOYequoWinMoRhR
-AQCNahW5eUjR1bOxY/SSq1I85X8gv0s7uXBD5JlYYGPRBbgzBGsH75kWCSsGAQQB
-2kcPAQEHQFEwgGZjfR4J5JT3YbtzU3zDi+KF4+yJ3kP2SJs04OmWiPUEGBYKACYW
-IQRKitcIRI8ZPD3WH3TmYK4scsDZ4gUCawfvmQIbAgUJA8JnAACBCRDmYK4scsDZ
-4nYgBBkWCgAdFiEEFS6AcuHIUJnS9rn+SB6uL/lpnwAFAmsH75kACgkQSB6uL/lp
-nwBE/AD/Y9+JfA5+5A1jw7n0AsDDEixOd6hoyy0VrxzMggBZNZgBAKFAW6aMWVjE
-fOD6ozj+2vYAGdF+Q8FTdFW6XVkMWgAEH2kBALuJ0DZKtPA9FKa5pVEA0gcrmN7n
-9oTGLLi/ekXdneQ9AQDIacvYvl0Df+W6BA/JJOyr0LrhdcQs+eXYi8a5QqbNDrg4
-BGsH750SCisGAQQBl1UBBQEBB0Cab5IYWLtpedYwXHv97cGXaF0BXvn7kg7XWbeI
-DFOpNQMBCAeIfgQYFgoAJhYhBEqK1whEjxk8PdYfdOZgrixywNniBQJrB++dAhsM
-BQkDwmcAAAoJEOZgrixywNniE2QA/0yA38tSrXxxyF3CS7ilgHJs7oUjCAR1P05T
-G3v2JCQrAQDpbkdNMCSXSisrwjy/9bfEXJDNbW387g20dw0XbYhKDbgzBGsH76AW
-CSsGAQQB2kcPAQEHQPOit5gYKGOh6Wwy3Q/nyLpyN8tg/vDjpNiXQc7dIV27iH4E
-GBYKACYWIQRKitcIRI8ZPD3WH3TmYK4scsDZ4gUCawfvoAIbIAUJA8JnAAAKCRDm
-YK4scsDZ4hRKAQDeaA/X3yHEfc63gfSvjxrtlE9+x08VenDpsi5nC1DY8wEA5V8Z
-z/c81C6a8TUAiqLTG7SoaYekq6PlfOSWyEU/Igg=
-=E0YK
------END PGP PUBLIC KEY BLOCK-----</pre>
-        <button type="button" class="copy-button" id="gpg-copy">Copy to clipboard</button>
-    </div>
-</dialog>
-
-<script src="js/main.js"></script>
 </body>
 </html>
